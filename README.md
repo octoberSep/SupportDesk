@@ -47,3 +47,6 @@ Open `http://localhost:5173/` in your browser.
 ## Project Purpose
 
 Built as a practical full-stack project to learn frontend development, backend APIs, authentication, database management, and role-based access control.
+## Application Screenshot
+
+![SupportDesk Dashboard](dashboard.png)
