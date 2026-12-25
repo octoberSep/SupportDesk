@@ -11,3 +11,4 @@ dist/
 
 # IDE
 .vscode/
+backend/venv/
